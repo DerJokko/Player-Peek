@@ -1,0 +1,8 @@
+{
+	"name": "PlayerPeek",
+	"creator": "AlsoMii",
+	"description": "peek important player info",
+	"version": "1.0.0",
+	"entry": "index.js",
+	"requires": []
+}
